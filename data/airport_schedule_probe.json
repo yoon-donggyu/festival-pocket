@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-10T06:25:13.377202+00:00",
-  "elapsed_seconds": 4.81,
+  "generated_at_utc": "2026-12-10T09:54:58.878755+00:00",
+  "elapsed_seconds": 3.47,
   "timeout_seconds": 35,
   "max_attempts": 2,
   "max_workers": 8,
@@ -26,6 +26,31 @@
           "ok": true,
           "status": 200,
           "error_or_preview": "{\"response\": {\"header\": {\"resultCode\": \"00\", \"resultMsg\": \"NORMAL SERVICE.\"}, \"body\": {\"numOfRows\": 10, \"pageNo\": 1, \"totalCount\": 173, \"items\": {\"item\": [{\"boardingKor\": \"서울/김포\", \"boardingEng\": \"GIMPO\", \"arrivedKor\": \"제주\", \"arrivedEng\": \"JEJU\", \"airlineKorean\": \"에어서울\", \"airlineEnglish\": \"AIR SEOUL\", \"airFln\": \"RS6347\", \"std\": \"0600\", \"etd\": \"0620\", \"io\": \"O\", \"line\": \"국내\", \"gate\": \"1\", \"rmkKor\": \"출발\", \"rmkEng\": \"DEPARTED\", \"city\": \"CJU\", \"airport\": \"GMP\"}, {\"boardingKor\": \"서울/김포\", \"boardingEng\""
+        }
+      ],
+      "attempt_count": 1
+    },
+    {
+      "provider": "KAC_INT",
+      "endpoint": "https://apis.data.go.kr/B551178/flight-schedule/int",
+      "params_without_key": {
+        "pageNo": "1",
+        "numOfRows": "30",
+        "schDate": "20260901",
+        "schDeptCityCode": "GMP",
+        "schArrvCityCode": "HND",
+        "type": "json"
+      },
+      "ok": true,
+      "status": 200,
+      "content_type": "application/json",
+      "body_preview": "{\"response\": {\"header\": {\"resultCode\": \"00\", \"resultMsg\": \"NORMAL SERVICE.\"}, \"body\": {\"numOfRows\": 30, \"pageNo\": 1, \"totalCount\": 12, \"items\": {\"item\": [{\"airlinehomepageUrl\": null, \"airlineKorean\": \"전일본공수\", \"airlineEnglish\": \"ALL NIPPON AIRWAYS\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-25T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"NH862\", \"internationalStdate\": \"2026-03-30T00:00:00\", \"internationalTime\": \"0740\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"일본항공\", \"airlineEnglish\": \"JAPAN AIRLINES\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-01T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"JL90\", \"internationalStdate\": \"2026-05-10T00:00:00\", \"internationalTime\": \"0800\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"아시아나항공\", \"airlineEnglish\": \"ASIANA AIRLINES\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"OZ1085\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"0840\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"대한항공\", \"airlineEnglish\": \"KOREAN AIR\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"KE2101\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"0900\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"일본항공\", \"airlineEnglish\": \"JAPAN AIRLINES\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"JL92\", \"internationalStdate\": \"2026-05-10T00:00:00\", \"internationalTime\": \"1205\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"전일본공수\", \"airlineEnglish\": \"ALL NIPPON AIRWAYS\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"NH864\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"1240\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"아시아나항공\", \"airlineEnglish\": \"ASIANA AIRLINES\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"OZ1045\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"1545\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"대한항공\", \"airlineEnglish\": \"KOREAN AIR\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"KE2103\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"1620\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"대한항공\", \"airlineEnglish\": \"KOREAN AIR\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"KE2105\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"1840\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"일본항공\", \"airlineEnglish\": \"JAPAN AIRLINES\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-09-30T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"JL94\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"1915\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"아시아나항공\", \"airlineEnglish\": \"ASIANA AIRLINES\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"OZ1065\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"1950\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"전일본공수\", \"airlineEnglish\": \"ALL NIPPON AIRWAYS\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"NH868\", \"internationalStdate\": \"2026-08-26T00:00:00\", \"internationalTime\": \"1955\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}]}}}}",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "status": 200,
+          "error_or_preview": "{\"response\": {\"header\": {\"resultCode\": \"00\", \"resultMsg\": \"NORMAL SERVICE.\"}, \"body\": {\"numOfRows\": 30, \"pageNo\": 1, \"totalCount\": 12, \"items\": {\"item\": [{\"airlinehomepageUrl\": null, \"airlineKorean\": \"전일본공수\", \"airlineEnglish\": \"ALL NIPPON AIRWAYS\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-25T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"NH862\", \"internationalStdate\": \"2026-03-30T00:00:00\", \"internationalTime\": "
         }
       ],
       "attempt_count": 1
@@ -80,31 +105,6 @@
       "attempt_count": 1
     },
     {
-      "provider": "KAC_INT",
-      "endpoint": "https://apis.data.go.kr/B551178/flight-schedule/int",
-      "params_without_key": {
-        "pageNo": "1",
-        "numOfRows": "30",
-        "schDate": "20260901",
-        "schDeptCityCode": "GMP",
-        "schArrvCityCode": "HND",
-        "type": "json"
-      },
-      "ok": true,
-      "status": 200,
-      "content_type": "application/json",
-      "body_preview": "{\"response\": {\"header\": {\"resultCode\": \"00\", \"resultMsg\": \"NORMAL SERVICE.\"}, \"body\": {\"numOfRows\": 30, \"pageNo\": 1, \"totalCount\": 12, \"items\": {\"item\": [{\"airlinehomepageUrl\": null, \"airlineKorean\": \"전일본공수\", \"airlineEnglish\": \"ALL NIPPON AIRWAYS\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-25T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"NH862\", \"internationalStdate\": \"2026-03-30T00:00:00\", \"internationalTime\": \"0740\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"일본항공\", \"airlineEnglish\": \"JAPAN AIRLINES\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-01T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"JL90\", \"internationalStdate\": \"2026-05-10T00:00:00\", \"internationalTime\": \"0800\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"아시아나항공\", \"airlineEnglish\": \"ASIANA AIRLINES\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"OZ1085\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"0840\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"대한항공\", \"airlineEnglish\": \"KOREAN AIR\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"KE2101\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"0900\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"일본항공\", \"airlineEnglish\": \"JAPAN AIRLINES\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"JL92\", \"internationalStdate\": \"2026-05-10T00:00:00\", \"internationalTime\": \"1205\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"전일본공수\", \"airlineEnglish\": \"ALL NIPPON AIRWAYS\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"NH864\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"1240\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"아시아나항공\", \"airlineEnglish\": \"ASIANA AIRLINES\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"OZ1045\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"1545\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"대한항공\", \"airlineEnglish\": \"KOREAN AIR\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"KE2103\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"1620\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"대한항공\", \"airlineEnglish\": \"KOREAN AIR\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"KE2105\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"1840\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"일본항공\", \"airlineEnglish\": \"JAPAN AIRLINES\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-09-30T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"JL94\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"1915\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"아시아나항공\", \"airlineEnglish\": \"ASIANA AIRLINES\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"OZ1065\", \"internationalStdate\": \"2026-03-29T00:00:00\", \"internationalTime\": \"1950\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}, {\"airlinehomepageUrl\": null, \"airlineKorean\": \"전일본공수\", \"airlineEnglish\": \"ALL NIPPON AIRWAYS\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-24T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"NH868\", \"internationalStdate\": \"2026-08-26T00:00:00\", \"internationalTime\": \"1955\", \"internationalSun\": \"Y\", \"internationalMon\": \"Y\", \"internationalTue\": \"Y\", \"internationalWed\": \"Y\", \"internationalThu\": \"Y\", \"internationalFri\": \"Y\", \"internationalSat\": \"Y\", \"flightPurpose\": \"여객기\"}]}}}}",
-      "attempts": [
-        {
-          "attempt": 1,
-          "ok": true,
-          "status": 200,
-          "error_or_preview": "{\"response\": {\"header\": {\"resultCode\": \"00\", \"resultMsg\": \"NORMAL SERVICE.\"}, \"body\": {\"numOfRows\": 30, \"pageNo\": 1, \"totalCount\": 12, \"items\": {\"item\": [{\"airlinehomepageUrl\": null, \"airlineKorean\": \"전일본공수\", \"airlineEnglish\": \"ALL NIPPON AIRWAYS\", \"airport\": \"서울/김포\", \"airportCode\": \"GMP\", \"city\": \"도쿄/하네다\", \"cityCode\": \"HND\", \"internationalEddate\": \"2026-10-25T00:00:00\", \"internationalIoType\": \"OUT\", \"internationalNum\": \"NH862\", \"internationalStdate\": \"2026-03-30T00:00:00\", \"internationalTime\": "
-        }
-      ],
-      "attempt_count": 1
-    },
-    {
       "provider": "IIAC_DEPARTURES",
       "endpoint": "https://apis.data.go.kr/B551177/StatusOfPaxFltSched/getPaxFltSchedDeparturesDeOdp",
       "params_without_key": {
@@ -132,34 +132,6 @@
   "top50_verifications": [
     {
       "rank": 1,
-      "key": "GMP-PVG-2026-12-10T15:40:00+09:00-2026-12-15T20:10:00+08:00-TW-721",
-      "origin": "GMP",
-      "destination": "PVG",
-      "departure_at": "2026-12-10T15:40:00+09:00",
-      "return_at": "2026-12-15T20:10:00+08:00",
-      "airline": "TW",
-      "flight_number": "721",
-      "flight_code": "721",
-      "provider": "KAC_SCHEDULE_MATCH",
-      "verification_mode": "date_route_flight",
-      "api_ok": true,
-      "http_status": 200,
-      "route_match": false,
-      "flight_match": false,
-      "official_operation_score_25": 8,
-      "live_flight_search_api_ok": true,
-      "limitations": "KAC schedule is queried with the fare departure date. Live flight-search is a service-health signal for future dates.",
-      "params_without_key": {
-        "pageNo": "1",
-        "numOfRows": "200",
-        "schDate": "20261210",
-        "schDeptCityCode": "GMP",
-        "schArrvCityCode": "PVG",
-        "type": "json"
-      }
-    },
-    {
-      "rank": 2,
       "key": "ICN-TAO-2026-12-11T07:20:00+09:00-2026-12-13T08:00:00+08:00-LJ-841",
       "origin": "ICN",
       "destination": "TAO",
@@ -186,7 +158,7 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 2,
       "key": "GMP-PVG-2026-12-15T17:25:00+09:00-2026-12-20T07:40:00+08:00-TW-725",
       "origin": "GMP",
       "destination": "PVG",
@@ -214,7 +186,62 @@
       }
     },
     {
+      "rank": 3,
+      "key": "ICN-TAO-2026-12-21T07:20:00+09:00-2026-12-25T09:20:00+08:00-LJ-841",
+      "origin": "ICN",
+      "destination": "TAO",
+      "departure_at": "2026-12-21T07:20:00+09:00",
+      "return_at": "2026-12-25T09:20:00+08:00",
+      "airline": "LJ",
+      "flight_number": "841",
+      "flight_code": "841",
+      "provider": "IIAC_SCHEDULE_MATCH",
+      "verification_mode": "route_flight_schedule",
+      "api_ok": true,
+      "http_status": 200,
+      "route_match": true,
+      "flight_match": true,
+      "official_operation_score_25": 25,
+      "live_flight_search_api_ok": true,
+      "limitations": "IIAC timetable has no requested travel date; match confirms the route/flight exists in the published regular timetable, not current sale availability.",
+      "params_without_key": {
+        "pageNo": "1",
+        "numOfRows": "1000",
+        "type": "json",
+        "airport": "TAO",
+        "lang": "K"
+      }
+    },
+    {
       "rank": 4,
+      "key": "GMP-PVG-2026-12-16T19:05:00+09:00-2026-12-21T20:10:00+08:00-TW-729",
+      "origin": "GMP",
+      "destination": "PVG",
+      "departure_at": "2026-12-16T19:05:00+09:00",
+      "return_at": "2026-12-21T20:10:00+08:00",
+      "airline": "TW",
+      "flight_number": "729",
+      "flight_code": "729",
+      "provider": "KAC_SCHEDULE_MATCH",
+      "verification_mode": "date_route_flight",
+      "api_ok": true,
+      "http_status": 200,
+      "route_match": false,
+      "flight_match": false,
+      "official_operation_score_25": 8,
+      "live_flight_search_api_ok": true,
+      "limitations": "KAC schedule is queried with the fare departure date. Live flight-search is a service-health signal for future dates.",
+      "params_without_key": {
+        "pageNo": "1",
+        "numOfRows": "200",
+        "schDate": "20261216",
+        "schDeptCityCode": "GMP",
+        "schArrvCityCode": "PVG",
+        "type": "json"
+      }
+    },
+    {
+      "rank": 5,
       "key": "ICN-TAO-2026-12-24T06:55:00+09:00-2026-12-28T10:30:00+08:00-SC-4624",
       "origin": "ICN",
       "destination": "TAO",
@@ -237,33 +264,6 @@
         "numOfRows": "1000",
         "type": "json",
         "airport": "TAO",
-        "lang": "K"
-      }
-    },
-    {
-      "rank": 5,
-      "key": "ICN-PVG-2026-12-16T14:00:00+09:00-2026-12-21T11:10:00+08:00-SC-4612",
-      "origin": "ICN",
-      "destination": "PVG",
-      "departure_at": "2026-12-16T14:00:00+09:00",
-      "return_at": "2026-12-21T11:10:00+08:00",
-      "airline": "SC",
-      "flight_number": "4612",
-      "flight_code": "4612",
-      "provider": "IIAC_SCHEDULE_MATCH",
-      "verification_mode": "route_flight_schedule",
-      "api_ok": true,
-      "http_status": 200,
-      "route_match": true,
-      "flight_match": false,
-      "official_operation_score_25": 15,
-      "live_flight_search_api_ok": true,
-      "limitations": "IIAC timetable has no requested travel date; match confirms the route/flight exists in the published regular timetable, not current sale availability.",
-      "params_without_key": {
-        "pageNo": "1",
-        "numOfRows": "1000",
-        "type": "json",
-        "airport": "PVG",
         "lang": "K"
       }
     },
@@ -488,34 +488,6 @@
     },
     {
       "rank": 14,
-      "key": "GMP-PVG-2026-12-10T15:50:00+09:00-2026-12-13T20:10:00+08:00-7C-175",
-      "origin": "GMP",
-      "destination": "PVG",
-      "departure_at": "2026-12-10T15:50:00+09:00",
-      "return_at": "2026-12-13T20:10:00+08:00",
-      "airline": "7C",
-      "flight_number": "175",
-      "flight_code": "175",
-      "provider": "KAC_SCHEDULE_MATCH",
-      "verification_mode": "date_route_flight",
-      "api_ok": true,
-      "http_status": 200,
-      "route_match": false,
-      "flight_match": false,
-      "official_operation_score_25": 8,
-      "live_flight_search_api_ok": true,
-      "limitations": "KAC schedule is queried with the fare departure date. Live flight-search is a service-health signal for future dates.",
-      "params_without_key": {
-        "pageNo": "1",
-        "numOfRows": "200",
-        "schDate": "20261210",
-        "schDeptCityCode": "GMP",
-        "schArrvCityCode": "PVG",
-        "type": "json"
-      }
-    },
-    {
-      "rank": 15,
       "key": "GMP-TPE-2026-12-14T07:20:00+09:00-2026-12-16T02:45:00+08:00-ZE-271",
       "origin": "GMP",
       "destination": "TPE",
@@ -543,7 +515,7 @@
       }
     },
     {
-      "rank": 16,
+      "rank": 15,
       "key": "ICN-PVG-2026-12-12T16:40:00+09:00-2026-12-16T11:00:00+08:00-MU-560",
       "origin": "ICN",
       "destination": "PVG",
@@ -570,7 +542,7 @@
       }
     },
     {
-      "rank": 17,
+      "rank": 16,
       "key": "ICN-TAO-2026-12-21T22:10:00+09:00-2026-12-24T08:55:00+08:00-SC-4620",
       "origin": "ICN",
       "destination": "TAO",
@@ -597,7 +569,7 @@
       }
     },
     {
-      "rank": 18,
+      "rank": 17,
       "key": "ICN-TAO-2026-12-23T22:10:00+09:00-2026-12-27T08:55:00+08:00-SC-4620",
       "origin": "ICN",
       "destination": "TAO",
@@ -624,7 +596,7 @@
       }
     },
     {
-      "rank": 19,
+      "rank": 18,
       "key": "ICN-TAO-2026-12-24T12:20:00+09:00-2026-12-27T16:40:00+08:00-SC-4610",
       "origin": "ICN",
       "destination": "TAO",
@@ -651,7 +623,7 @@
       }
     },
     {
-      "rank": 20,
+      "rank": 19,
       "key": "ICN-CAN-2026-12-14T08:30:00+09:00-2026-12-19T21:15:00+08:00-MU-2044",
       "origin": "ICN",
       "destination": "CAN",
@@ -678,7 +650,7 @@
       }
     },
     {
-      "rank": 21,
+      "rank": 20,
       "key": "ICN-PVG-2026-12-15T12:20:00+09:00-2026-12-20T11:10:00+08:00-SC-4610",
       "origin": "ICN",
       "destination": "PVG",
@@ -705,7 +677,7 @@
       }
     },
     {
-      "rank": 22,
+      "rank": 21,
       "key": "ICN-PVG-2026-12-12T16:40:00+09:00-2026-12-19T10:55:00+08:00-MU-560",
       "origin": "ICN",
       "destination": "PVG",
@@ -732,7 +704,7 @@
       }
     },
     {
-      "rank": 23,
+      "rank": 22,
       "key": "ICN-XIY-2026-12-11T12:45:00+09:00-2026-12-13T12:25:00+08:00-CZ-682",
       "origin": "ICN",
       "destination": "XIY",
@@ -759,7 +731,7 @@
       }
     },
     {
-      "rank": 24,
+      "rank": 23,
       "key": "GMP-PVG-2026-12-19T06:45:00+09:00-2026-12-22T20:10:00+08:00-7C-105",
       "origin": "GMP",
       "destination": "PVG",
@@ -787,7 +759,61 @@
       }
     },
     {
+      "rank": 24,
+      "key": "ICN-CTU-2026-12-16T20:05:00+09:00-2026-12-20T19:10:00+08:00-CZ-638",
+      "origin": "ICN",
+      "destination": "CTU",
+      "departure_at": "2026-12-16T20:05:00+09:00",
+      "return_at": "2026-12-20T19:10:00+08:00",
+      "airline": "CZ",
+      "flight_number": "638",
+      "flight_code": "638",
+      "provider": "IIAC_SCHEDULE_MATCH",
+      "verification_mode": "route_flight_schedule",
+      "api_ok": true,
+      "http_status": 200,
+      "route_match": false,
+      "flight_match": false,
+      "official_operation_score_25": 8,
+      "live_flight_search_api_ok": true,
+      "limitations": "IIAC timetable has no requested travel date; match confirms the route/flight exists in the published regular timetable, not current sale availability.",
+      "params_without_key": {
+        "pageNo": "1",
+        "numOfRows": "1000",
+        "type": "json",
+        "airport": "CTU",
+        "lang": "K"
+      }
+    },
+    {
       "rank": 25,
+      "key": "ICN-PVG-2026-12-16T14:00:00+09:00-2026-12-21T11:10:00+08:00-SC-4612",
+      "origin": "ICN",
+      "destination": "PVG",
+      "departure_at": "2026-12-16T14:00:00+09:00",
+      "return_at": "2026-12-21T11:10:00+08:00",
+      "airline": "SC",
+      "flight_number": "4612",
+      "flight_code": "4612",
+      "provider": "IIAC_SCHEDULE_MATCH",
+      "verification_mode": "route_flight_schedule",
+      "api_ok": true,
+      "http_status": 200,
+      "route_match": true,
+      "flight_match": false,
+      "official_operation_score_25": 15,
+      "live_flight_search_api_ok": true,
+      "limitations": "IIAC timetable has no requested travel date; match confirms the route/flight exists in the published regular timetable, not current sale availability.",
+      "params_without_key": {
+        "pageNo": "1",
+        "numOfRows": "1000",
+        "type": "json",
+        "airport": "PVG",
+        "lang": "K"
+      }
+    },
+    {
+      "rank": 26,
       "key": "ICN-HKG-2026-12-15T21:50:00+09:00-2026-12-17T21:05:00+08:00-UO-627",
       "origin": "ICN",
       "destination": "HKG",
@@ -814,7 +840,7 @@
       }
     },
     {
-      "rank": 26,
+      "rank": 27,
       "key": "GMP-PVG-2026-12-17T06:05:00+09:00-2026-12-20T20:10:00+08:00-LJ-6301",
       "origin": "GMP",
       "destination": "PVG",
@@ -842,7 +868,7 @@
       }
     },
     {
-      "rank": 27,
+      "rank": 28,
       "key": "GMP-TPE-2026-12-19T19:55:00+09:00-2026-12-21T02:45:00+08:00-ZE-225",
       "origin": "GMP",
       "destination": "TPE",
@@ -870,7 +896,7 @@
       }
     },
     {
-      "rank": 28,
+      "rank": 29,
       "key": "GMP-TPE-2026-12-19T19:35:00+09:00-2026-12-22T07:05:00+08:00-ZE-223",
       "origin": "GMP",
       "destination": "TPE",
@@ -898,7 +924,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 30,
       "key": "GMP-HKG-2026-12-12T18:40:00+09:00-2026-12-16T02:10:00+08:00-ZE-283",
       "origin": "GMP",
       "destination": "HKG",
@@ -926,7 +952,7 @@
       }
     },
     {
-      "rank": 30,
+      "rank": 31,
       "key": "GMP-PKX-2026-12-16T06:20:00+09:00-2026-12-21T14:30:00+08:00-7C-151",
       "origin": "GMP",
       "destination": "PKX",
@@ -954,7 +980,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 32,
       "key": "GMP-HKG-2026-12-15T18:30:00+09:00-2026-12-17T02:10:00+08:00-ZE-221",
       "origin": "GMP",
       "destination": "HKG",
@@ -982,7 +1008,7 @@
       }
     },
     {
-      "rank": 32,
+      "rank": 33,
       "key": "ICN-CAN-2026-12-12T14:00:00+09:00-2026-12-19T17:55:00+08:00-MU-2018",
       "origin": "ICN",
       "destination": "CAN",
@@ -1009,7 +1035,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "key": "GMP-PKX-2026-12-14T18:35:00+09:00-2026-12-16T17:55:00+08:00-ZE-283",
       "origin": "GMP",
       "destination": "PKX",
@@ -1037,7 +1063,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 35,
       "key": "ICN-PVG-2026-12-16T20:20:00+09:00-2026-12-19T13:45:00+08:00-SC-4616",
       "origin": "ICN",
       "destination": "PVG",
@@ -1064,7 +1090,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 36,
       "key": "ICN-PVG-2026-12-23T20:20:00+09:00-2026-12-27T13:45:00+08:00-SC-4616",
       "origin": "ICN",
       "destination": "PVG",
@@ -1091,7 +1117,7 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 37,
       "key": "GMP-HKG-2026-12-12T18:40:00+09:00-2026-12-15T02:55:00+08:00-ZE-283",
       "origin": "GMP",
       "destination": "HKG",
@@ -1119,7 +1145,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 38,
       "key": "ICN-CAN-2026-12-13T12:20:00+09:00-2026-12-20T12:50:00+08:00-SC-4610",
       "origin": "ICN",
       "destination": "CAN",
@@ -1146,7 +1172,7 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 39,
       "key": "GMP-PKX-2026-12-15T06:25:00+09:00-2026-12-22T17:55:00+08:00-7C-101",
       "origin": "GMP",
       "destination": "PKX",
@@ -1174,7 +1200,7 @@
       }
     },
     {
-      "rank": 39,
+      "rank": 40,
       "key": "ICN-CAN-2026-12-15T08:30:00+09:00-2026-12-25T21:15:00+08:00-FM-3076",
       "origin": "ICN",
       "destination": "CAN",
@@ -1201,7 +1227,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 41,
       "key": "GMP-PEK-2026-12-14T08:35:00+09:00-2026-12-16T10:55:00+08:00-OZ-3355",
       "origin": "GMP",
       "destination": "PEK",
@@ -1229,7 +1255,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 42,
       "key": "ICN-PVG-2026-12-17T06:55:00+09:00-2026-12-21T13:45:00+08:00-SC-4624",
       "origin": "ICN",
       "destination": "PVG",
@@ -1256,7 +1282,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "key": "ICN-PVG-2026-12-11T16:05:00+09:00-2026-12-14T22:30:00+08:00-MU-268",
       "origin": "ICN",
       "destination": "PVG",
@@ -1283,35 +1309,34 @@
       }
     },
     {
-      "rank": 43,
-      "key": "GMP-PVG-2026-12-16T06:45:00+09:00-2026-12-21T06:15:00+08:00-ZE-201",
-      "origin": "GMP",
-      "destination": "PVG",
-      "departure_at": "2026-12-16T06:45:00+09:00",
-      "return_at": "2026-12-21T06:15:00+08:00",
-      "airline": "ZE",
-      "flight_number": "201",
-      "flight_code": "201",
-      "provider": "KAC_SCHEDULE_MATCH",
-      "verification_mode": "date_route_flight",
+      "rank": 44,
+      "key": "ICN-CAN-2026-12-12T11:45:00+09:00-2026-12-18T13:40:00+08:00-SC-8002",
+      "origin": "ICN",
+      "destination": "CAN",
+      "departure_at": "2026-12-12T11:45:00+09:00",
+      "return_at": "2026-12-18T13:40:00+08:00",
+      "airline": "SC",
+      "flight_number": "8002",
+      "flight_code": "8002",
+      "provider": "IIAC_SCHEDULE_MATCH",
+      "verification_mode": "route_flight_schedule",
       "api_ok": true,
       "http_status": 200,
-      "route_match": false,
+      "route_match": true,
       "flight_match": false,
-      "official_operation_score_25": 8,
+      "official_operation_score_25": 15,
       "live_flight_search_api_ok": true,
-      "limitations": "KAC schedule is queried with the fare departure date. Live flight-search is a service-health signal for future dates.",
+      "limitations": "IIAC timetable has no requested travel date; match confirms the route/flight exists in the published regular timetable, not current sale availability.",
       "params_without_key": {
         "pageNo": "1",
-        "numOfRows": "200",
-        "schDate": "20261216",
-        "schDeptCityCode": "GMP",
-        "schArrvCityCode": "PVG",
-        "type": "json"
+        "numOfRows": "1000",
+        "type": "json",
+        "airport": "CAN",
+        "lang": "K"
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "key": "GMP-TPE-2026-12-15T20:30:00+09:00-2026-12-17T03:05:00+08:00-ZE-227",
       "origin": "GMP",
       "destination": "TPE",
@@ -1336,33 +1361,6 @@
         "schDeptCityCode": "GMP",
         "schArrvCityCode": "TPE",
         "type": "json"
-      }
-    },
-    {
-      "rank": 45,
-      "key": "ICN-CAN-2026-12-12T11:45:00+09:00-2026-12-18T13:40:00+08:00-SC-8002",
-      "origin": "ICN",
-      "destination": "CAN",
-      "departure_at": "2026-12-12T11:45:00+09:00",
-      "return_at": "2026-12-18T13:40:00+08:00",
-      "airline": "SC",
-      "flight_number": "8002",
-      "flight_code": "8002",
-      "provider": "IIAC_SCHEDULE_MATCH",
-      "verification_mode": "route_flight_schedule",
-      "api_ok": true,
-      "http_status": 200,
-      "route_match": true,
-      "flight_match": false,
-      "official_operation_score_25": 15,
-      "live_flight_search_api_ok": true,
-      "limitations": "IIAC timetable has no requested travel date; match confirms the route/flight exists in the published regular timetable, not current sale availability.",
-      "params_without_key": {
-        "pageNo": "1",
-        "numOfRows": "1000",
-        "type": "json",
-        "airport": "CAN",
-        "lang": "K"
       }
     },
     {
@@ -1394,34 +1392,6 @@
     },
     {
       "rank": 47,
-      "key": "GMP-HKG-2026-12-10T18:40:00+09:00-2026-12-14T02:55:00+08:00-RS-6439",
-      "origin": "GMP",
-      "destination": "HKG",
-      "departure_at": "2026-12-10T18:40:00+09:00",
-      "return_at": "2026-12-14T02:55:00+08:00",
-      "airline": "RS",
-      "flight_number": "6439",
-      "flight_code": "6439",
-      "provider": "KAC_SCHEDULE_MATCH",
-      "verification_mode": "date_route_flight",
-      "api_ok": true,
-      "http_status": 200,
-      "route_match": false,
-      "flight_match": false,
-      "official_operation_score_25": 8,
-      "live_flight_search_api_ok": true,
-      "limitations": "KAC schedule is queried with the fare departure date. Live flight-search is a service-health signal for future dates.",
-      "params_without_key": {
-        "pageNo": "1",
-        "numOfRows": "200",
-        "schDate": "20261210",
-        "schDeptCityCode": "GMP",
-        "schArrvCityCode": "HKG",
-        "type": "json"
-      }
-    },
-    {
-      "rank": 48,
       "key": "GMP-TPE-2026-12-15T15:45:00+09:00-2026-12-18T03:05:00+08:00-ZE-217",
       "origin": "GMP",
       "destination": "TPE",
@@ -1449,7 +1419,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 48,
       "key": "ICN-CTU-2026-12-29T20:05:00+09:00-2026-12-31T09:00:00+08:00-CZ-638",
       "origin": "ICN",
       "destination": "CTU",
@@ -1476,7 +1446,7 @@
       }
     },
     {
-      "rank": 50,
+      "rank": 49,
       "key": "ICN-KIX-2026-12-14T20:20:00+09:00-2026-12-16T11:15:00+09:00-TW-307",
       "origin": "ICN",
       "destination": "KIX",
@@ -1503,7 +1473,7 @@
       }
     },
     {
-      "rank": 51,
+      "rank": 50,
       "key": "GMP-HKG-2026-12-16T15:45:00+09:00-2026-12-18T02:55:00+08:00-ZE-217",
       "origin": "GMP",
       "destination": "HKG",
@@ -1528,6 +1498,33 @@
         "schDeptCityCode": "GMP",
         "schArrvCityCode": "HKG",
         "type": "json"
+      }
+    },
+    {
+      "rank": 51,
+      "key": "ICN-PQC-2026-12-14T19:00:00+09:00-2026-12-23T22:20:00+07:00-TW-55",
+      "origin": "ICN",
+      "destination": "PQC",
+      "departure_at": "2026-12-14T19:00:00+09:00",
+      "return_at": "2026-12-23T22:20:00+07:00",
+      "airline": "TW",
+      "flight_number": "55",
+      "flight_code": "TW55",
+      "provider": "IIAC_SCHEDULE_MATCH",
+      "verification_mode": "route_flight_schedule",
+      "api_ok": true,
+      "http_status": 200,
+      "route_match": true,
+      "flight_match": false,
+      "official_operation_score_25": 15,
+      "live_flight_search_api_ok": true,
+      "limitations": "IIAC timetable has no requested travel date; match confirms the route/flight exists in the published regular timetable, not current sale availability.",
+      "params_without_key": {
+        "pageNo": "1",
+        "numOfRows": "1000",
+        "type": "json",
+        "airport": "PQC",
+        "lang": "K"
       }
     },
     {
@@ -2079,34 +2076,6 @@
     },
     {
       "rank": 72,
-      "key": "GMP-HKG-2026-12-10T17:35:00+09:00-2026-12-13T15:25:00+08:00-ZE-283",
-      "origin": "GMP",
-      "destination": "HKG",
-      "departure_at": "2026-12-10T17:35:00+09:00",
-      "return_at": "2026-12-13T15:25:00+08:00",
-      "airline": "ZE",
-      "flight_number": "283",
-      "flight_code": "283",
-      "provider": "KAC_SCHEDULE_MATCH",
-      "verification_mode": "date_route_flight",
-      "api_ok": true,
-      "http_status": 200,
-      "route_match": false,
-      "flight_match": false,
-      "official_operation_score_25": 8,
-      "live_flight_search_api_ok": true,
-      "limitations": "KAC schedule is queried with the fare departure date. Live flight-search is a service-health signal for future dates.",
-      "params_without_key": {
-        "pageNo": "1",
-        "numOfRows": "200",
-        "schDate": "20261210",
-        "schDeptCityCode": "GMP",
-        "schArrvCityCode": "HKG",
-        "type": "json"
-      }
-    },
-    {
-      "rank": 73,
       "key": "ICN-PKX-2026-12-13T12:45:00+09:00-2026-12-17T19:15:00+08:00-CZ-682",
       "origin": "ICN",
       "destination": "PKX",
@@ -2133,7 +2102,7 @@
       }
     },
     {
-      "rank": 74,
+      "rank": 73,
       "key": "ICN-PKX-2026-12-16T12:45:00+09:00-2026-12-18T19:15:00+08:00-CZ-682",
       "origin": "ICN",
       "destination": "PKX",
@@ -2160,7 +2129,7 @@
       }
     },
     {
-      "rank": 75,
+      "rank": 74,
       "key": "ICN-TPE-2026-12-14T22:55:00+09:00-2026-12-16T02:45:00+08:00-TR-873",
       "origin": "ICN",
       "destination": "TPE",
@@ -2187,7 +2156,7 @@
       }
     },
     {
-      "rank": 76,
+      "rank": 75,
       "key": "ICN-CAN-2026-12-18T11:45:00+09:00-2026-12-22T12:50:00+08:00-SC-8002",
       "origin": "ICN",
       "destination": "CAN",
@@ -2214,7 +2183,7 @@
       }
     },
     {
-      "rank": 77,
+      "rank": 76,
       "key": "GMP-HKG-2026-12-14T17:25:00+09:00-2026-12-16T02:55:00+08:00-TW-725",
       "origin": "GMP",
       "destination": "HKG",
@@ -2242,7 +2211,7 @@
       }
     },
     {
-      "rank": 78,
+      "rank": 77,
       "key": "ICN-PKX-2026-12-15T21:55:00+09:00-2026-12-22T18:05:00+08:00-CA-132",
       "origin": "ICN",
       "destination": "PKX",
@@ -2269,7 +2238,7 @@
       }
     },
     {
-      "rank": 79,
+      "rank": 78,
       "key": "ICN-PEK-2026-12-16T10:45:00+09:00-2026-12-21T12:10:00+08:00-CA-710",
       "origin": "ICN",
       "destination": "PEK",
@@ -2296,7 +2265,7 @@
       }
     },
     {
-      "rank": 80,
+      "rank": 79,
       "key": "ICN-PKX-2026-12-11T11:45:00+09:00-2026-12-15T19:15:00+08:00-CZ-652",
       "origin": "ICN",
       "destination": "PKX",
@@ -2323,7 +2292,7 @@
       }
     },
     {
-      "rank": 81,
+      "rank": 80,
       "key": "ICN-PEK-2026-12-16T10:45:00+09:00-2026-12-23T19:00:00+08:00-CA-710",
       "origin": "ICN",
       "destination": "PEK",
@@ -2350,7 +2319,7 @@
       }
     },
     {
-      "rank": 82,
+      "rank": 81,
       "key": "ICN-CAN-2026-12-14T08:45:00+09:00-2026-12-17T12:50:00+08:00-SC-8014",
       "origin": "ICN",
       "destination": "CAN",
@@ -2377,7 +2346,7 @@
       }
     },
     {
-      "rank": 83,
+      "rank": 82,
       "key": "GMP-HKG-2026-12-14T17:25:00+09:00-2026-12-18T02:55:00+08:00-TW-725",
       "origin": "GMP",
       "destination": "HKG",
@@ -2405,7 +2374,7 @@
       }
     },
     {
-      "rank": 84,
+      "rank": 83,
       "key": "ICN-TPE-2026-12-15T22:55:00+09:00-2026-12-18T03:05:00+08:00-TR-873",
       "origin": "ICN",
       "destination": "TPE",
@@ -2432,7 +2401,7 @@
       }
     },
     {
-      "rank": 85,
+      "rank": 84,
       "key": "ICN-CAN-2026-12-13T06:55:00+09:00-2026-12-17T12:15:00+08:00-SC-4624",
       "origin": "ICN",
       "destination": "CAN",
@@ -2459,7 +2428,7 @@
       }
     },
     {
-      "rank": 86,
+      "rank": 85,
       "key": "ICN-SZX-2026-12-14T14:20:00+09:00-2026-12-20T17:40:00+08:00-MU-3082",
       "origin": "ICN",
       "destination": "SZX",
@@ -2486,7 +2455,7 @@
       }
     },
     {
-      "rank": 87,
+      "rank": 86,
       "key": "ICN-CAN-2026-12-16T11:45:00+09:00-2026-12-23T13:40:00+08:00-SC-8002",
       "origin": "ICN",
       "destination": "CAN",
@@ -2513,7 +2482,7 @@
       }
     },
     {
-      "rank": 88,
+      "rank": 87,
       "key": "ICN-SZX-2026-12-17T23:10:00+09:00-2026-12-19T21:15:00+08:00-WE-853",
       "origin": "ICN",
       "destination": "SZX",
@@ -2540,34 +2509,7 @@
       }
     },
     {
-      "rank": 89,
-      "key": "ICN-CAN-2026-12-19T20:20:00+09:00-2026-12-22T12:50:00+08:00-SC-4616",
-      "origin": "ICN",
-      "destination": "CAN",
-      "departure_at": "2026-12-19T20:20:00+09:00",
-      "return_at": "2026-12-22T12:50:00+08:00",
-      "airline": "SC",
-      "flight_number": "4616",
-      "flight_code": "4616",
-      "provider": "IIAC_SCHEDULE_MATCH",
-      "verification_mode": "route_flight_schedule",
-      "api_ok": true,
-      "http_status": 200,
-      "route_match": true,
-      "flight_match": false,
-      "official_operation_score_25": 15,
-      "live_flight_search_api_ok": true,
-      "limitations": "IIAC timetable has no requested travel date; match confirms the route/flight exists in the published regular timetable, not current sale availability.",
-      "params_without_key": {
-        "pageNo": "1",
-        "numOfRows": "1000",
-        "type": "json",
-        "airport": "CAN",
-        "lang": "K"
-      }
-    },
-    {
-      "rank": 90,
+      "rank": 88,
       "key": "GMP-PEK-2026-12-13T08:35:00+09:00-2026-12-18T02:50:00+08:00-OZ-3355",
       "origin": "GMP",
       "destination": "PEK",
@@ -2595,35 +2537,34 @@
       }
     },
     {
-      "rank": 91,
-      "key": "GMP-PKX-2026-12-14T19:05:00+09:00-2026-12-18T17:55:00+08:00-7C-137",
-      "origin": "GMP",
+      "rank": 89,
+      "key": "ICN-PKX-2026-12-17T11:45:00+09:00-2026-12-20T19:15:00+08:00-CZ-652",
+      "origin": "ICN",
       "destination": "PKX",
-      "departure_at": "2026-12-14T19:05:00+09:00",
-      "return_at": "2026-12-18T17:55:00+08:00",
-      "airline": "7C",
-      "flight_number": "137",
-      "flight_code": "137",
-      "provider": "KAC_SCHEDULE_MATCH",
-      "verification_mode": "date_route_flight",
+      "departure_at": "2026-12-17T11:45:00+09:00",
+      "return_at": "2026-12-20T19:15:00+08:00",
+      "airline": "CZ",
+      "flight_number": "652",
+      "flight_code": "652",
+      "provider": "IIAC_SCHEDULE_MATCH",
+      "verification_mode": "route_flight_schedule",
       "api_ok": true,
       "http_status": 200,
-      "route_match": false,
+      "route_match": true,
       "flight_match": false,
-      "official_operation_score_25": 8,
+      "official_operation_score_25": 15,
       "live_flight_search_api_ok": true,
-      "limitations": "KAC schedule is queried with the fare departure date. Live flight-search is a service-health signal for future dates.",
+      "limitations": "IIAC timetable has no requested travel date; match confirms the route/flight exists in the published regular timetable, not current sale availability.",
       "params_without_key": {
         "pageNo": "1",
-        "numOfRows": "200",
-        "schDate": "20261214",
-        "schDeptCityCode": "GMP",
-        "schArrvCityCode": "PKX",
-        "type": "json"
+        "numOfRows": "1000",
+        "type": "json",
+        "airport": "PKX",
+        "lang": "K"
       }
     },
     {
-      "rank": 92,
+      "rank": 90,
       "key": "GMP-PKX-2026-12-15T06:20:00+09:00-2026-12-17T17:55:00+08:00-TW-701",
       "origin": "GMP",
       "destination": "PKX",
@@ -2651,7 +2592,7 @@
       }
     },
     {
-      "rank": 93,
+      "rank": 91,
       "key": "GMP-PKX-2026-12-14T17:25:00+09:00-2026-12-17T17:55:00+08:00-TW-725",
       "origin": "GMP",
       "destination": "PKX",
@@ -2679,7 +2620,7 @@
       }
     },
     {
-      "rank": 94,
+      "rank": 92,
       "key": "GMP-PEK-2026-12-11T08:35:00+09:00-2026-12-15T10:55:00+08:00-OZ-3355",
       "origin": "GMP",
       "destination": "PEK",
@@ -2707,7 +2648,7 @@
       }
     },
     {
-      "rank": 95,
+      "rank": 93,
       "key": "ICN-CAN-2026-12-16T11:45:00+09:00-2026-12-29T12:15:00+08:00-SC-8002",
       "origin": "ICN",
       "destination": "CAN",
@@ -2734,7 +2675,7 @@
       }
     },
     {
-      "rank": 96,
+      "rank": 94,
       "key": "ICN-PEK-2026-12-15T10:45:00+09:00-2026-12-17T19:00:00+08:00-CA-710",
       "origin": "ICN",
       "destination": "PEK",
@@ -2761,34 +2702,7 @@
       }
     },
     {
-      "rank": 97,
-      "key": "ICN-HKG-2026-12-10T21:50:00+09:00-2026-12-14T07:15:00+08:00-UO-627",
-      "origin": "ICN",
-      "destination": "HKG",
-      "departure_at": "2026-12-10T21:50:00+09:00",
-      "return_at": "2026-12-14T07:15:00+08:00",
-      "airline": "UO",
-      "flight_number": "627",
-      "flight_code": "627",
-      "provider": "IIAC_SCHEDULE_MATCH",
-      "verification_mode": "route_flight_schedule",
-      "api_ok": true,
-      "http_status": 200,
-      "route_match": true,
-      "flight_match": true,
-      "official_operation_score_25": 25,
-      "live_flight_search_api_ok": true,
-      "limitations": "IIAC timetable has no requested travel date; match confirms the route/flight exists in the published regular timetable, not current sale availability.",
-      "params_without_key": {
-        "pageNo": "1",
-        "numOfRows": "1000",
-        "type": "json",
-        "airport": "HKG",
-        "lang": "K"
-      }
-    },
-    {
-      "rank": 98,
+      "rank": 95,
       "key": "GMP-HKG-2026-12-13T06:50:00+09:00-2026-12-15T02:55:00+08:00-TW-703",
       "origin": "GMP",
       "destination": "HKG",
@@ -2816,7 +2730,7 @@
       }
     },
     {
-      "rank": 99,
+      "rank": 96,
       "key": "ICN-TPE-2026-12-15T22:55:00+09:00-2026-12-17T18:10:00+08:00-TR-873",
       "origin": "ICN",
       "destination": "TPE",
@@ -2843,7 +2757,7 @@
       }
     },
     {
-      "rank": 100,
+      "rank": 97,
       "key": "ICN-HKG-2026-12-16T18:50:00+09:00-2026-12-18T02:55:00+08:00-7C-167",
       "origin": "ICN",
       "destination": "HKG",
@@ -2867,6 +2781,88 @@
         "type": "json",
         "airport": "HKG",
         "lang": "K"
+      }
+    },
+    {
+      "rank": 98,
+      "key": "ICN-CAN-2026-12-10T21:10:00+09:00-2026-12-13T19:05:00+08:00-SC-8010",
+      "origin": "ICN",
+      "destination": "CAN",
+      "departure_at": "2026-12-10T21:10:00+09:00",
+      "return_at": "2026-12-13T19:05:00+08:00",
+      "airline": "SC",
+      "flight_number": "8010",
+      "flight_code": "8010",
+      "provider": "IIAC_SCHEDULE_MATCH",
+      "verification_mode": "route_flight_schedule",
+      "api_ok": true,
+      "http_status": 200,
+      "route_match": true,
+      "flight_match": false,
+      "official_operation_score_25": 15,
+      "live_flight_search_api_ok": true,
+      "limitations": "IIAC timetable has no requested travel date; match confirms the route/flight exists in the published regular timetable, not current sale availability.",
+      "params_without_key": {
+        "pageNo": "1",
+        "numOfRows": "1000",
+        "type": "json",
+        "airport": "CAN",
+        "lang": "K"
+      }
+    },
+    {
+      "rank": 99,
+      "key": "ICN-PEK-2026-12-11T08:20:00+09:00-2026-12-15T10:50:00+08:00-OZ-331",
+      "origin": "ICN",
+      "destination": "PEK",
+      "departure_at": "2026-12-11T08:20:00+09:00",
+      "return_at": "2026-12-15T10:50:00+08:00",
+      "airline": "OZ",
+      "flight_number": "331",
+      "flight_code": "331",
+      "provider": "IIAC_SCHEDULE_MATCH",
+      "verification_mode": "route_flight_schedule",
+      "api_ok": true,
+      "http_status": 200,
+      "route_match": true,
+      "flight_match": true,
+      "official_operation_score_25": 25,
+      "live_flight_search_api_ok": true,
+      "limitations": "IIAC timetable has no requested travel date; match confirms the route/flight exists in the published regular timetable, not current sale availability.",
+      "params_without_key": {
+        "pageNo": "1",
+        "numOfRows": "1000",
+        "type": "json",
+        "airport": "PEK",
+        "lang": "K"
+      }
+    },
+    {
+      "rank": 100,
+      "key": "GMP-PVG-2026-12-10T19:05:00+09:00-2026-12-12T15:10:00+08:00-TW-729",
+      "origin": "GMP",
+      "destination": "PVG",
+      "departure_at": "2026-12-10T19:05:00+09:00",
+      "return_at": "2026-12-12T15:10:00+08:00",
+      "airline": "TW",
+      "flight_number": "729",
+      "flight_code": "729",
+      "provider": "KAC_SCHEDULE_MATCH",
+      "verification_mode": "date_route_flight",
+      "api_ok": true,
+      "http_status": 200,
+      "route_match": false,
+      "flight_match": false,
+      "official_operation_score_25": 8,
+      "live_flight_search_api_ok": true,
+      "limitations": "KAC schedule is queried with the fare departure date. Live flight-search is a service-health signal for future dates.",
+      "params_without_key": {
+        "pageNo": "1",
+        "numOfRows": "200",
+        "schDate": "20261210",
+        "schDeptCityCode": "GMP",
+        "schArrvCityCode": "PVG",
+        "type": "json"
       }
     }
   ],
