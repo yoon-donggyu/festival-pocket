@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T20:43:25.917109+00:00",
+  "generated_at_utc": "2026-12-19T00:48:49.388950+00:00",
   "requests": 568,
   "successful_requests": 560,
   "failed_requests": 8,
@@ -477,7 +477,7 @@
       "origin": "ICN",
       "destination": "KUL",
       "month": "2026-12",
-      "returned": 4,
+      "returned": 3,
       "accepted": 3
     },
     {
@@ -561,8 +561,8 @@
       "origin": "ICN",
       "destination": "DAD",
       "month": "2026-12",
-      "returned": 37,
-      "accepted": 31
+      "returned": 35,
+      "accepted": 30
     },
     {
       "origin": "ICN",
@@ -589,8 +589,8 @@
       "origin": "ICN",
       "destination": "CXR",
       "month": "2026-12",
-      "returned": 34,
-      "accepted": 33
+      "returned": 31,
+      "accepted": 30
     },
     {
       "origin": "ICN",
@@ -645,7 +645,7 @@
       "origin": "ICN",
       "destination": "SGN",
       "month": "2026-12",
-      "returned": 4,
+      "returned": 3,
       "accepted": 2
     },
     {
@@ -673,8 +673,8 @@
       "origin": "ICN",
       "destination": "PQC",
       "month": "2026-12",
-      "returned": 36,
-      "accepted": 30
+      "returned": 35,
+      "accepted": 29
     },
     {
       "origin": "ICN",
@@ -1037,8 +1037,8 @@
       "origin": "ICN",
       "destination": "TAS",
       "month": "2026-12",
-      "returned": 71,
-      "accepted": 47
+      "returned": 72,
+      "accepted": 48
     },
     {
       "origin": "ICN",
@@ -1065,7 +1065,7 @@
       "origin": "ICN",
       "destination": "DXB",
       "month": "2026-12",
-      "returned": 3,
+      "returned": 4,
       "accepted": 3
     },
     {
@@ -1989,8 +1989,8 @@
       "origin": "GMP",
       "destination": "NRT",
       "month": "2026-12",
-      "returned": 14,
-      "accepted": 13
+      "returned": 13,
+      "accepted": 12
     },
     {
       "origin": "GMP",
@@ -2493,8 +2493,8 @@
       "origin": "GMP",
       "destination": "DAD",
       "month": "2026-12",
-      "returned": 33,
-      "accepted": 31
+      "returned": 32,
+      "accepted": 30
     },
     {
       "origin": "GMP",
@@ -2521,8 +2521,8 @@
       "origin": "GMP",
       "destination": "CXR",
       "month": "2026-12",
-      "returned": 31,
-      "accepted": 30
+      "returned": 33,
+      "accepted": 32
     },
     {
       "origin": "GMP",
@@ -2605,8 +2605,8 @@
       "origin": "GMP",
       "destination": "PQC",
       "month": "2026-12",
-      "returned": 32,
-      "accepted": 29
+      "returned": 31,
+      "accepted": 28
     },
     {
       "origin": "GMP",
@@ -2717,7 +2717,7 @@
       "origin": "GMP",
       "destination": "PVG",
       "month": "2026-12",
-      "returned": 22,
+      "returned": 21,
       "accepted": 18
     },
     {
@@ -2829,8 +2829,8 @@
       "origin": "GMP",
       "destination": "CAN",
       "month": "2026-12",
-      "returned": 3,
-      "accepted": 2
+      "returned": 2,
+      "accepted": 1
     },
     {
       "origin": "GMP",
@@ -2969,8 +2969,8 @@
       "origin": "GMP",
       "destination": "TAS",
       "month": "2026-12",
-      "returned": 67,
-      "accepted": 47
+      "returned": 64,
+      "accepted": 44
     },
     {
       "origin": "GMP",
@@ -2997,7 +2997,7 @@
       "origin": "GMP",
       "destination": "DXB",
       "month": "2026-12",
-      "returned": 1,
+      "returned": 2,
       "accepted": 1
     },
     {
@@ -3613,8 +3613,8 @@
       "origin": "GMP",
       "destination": "JFK",
       "month": "2026-12",
-      "returned": 5,
-      "accepted": 5
+      "returned": 4,
+      "accepted": 4
     },
     {
       "origin": "GMP",
@@ -3697,8 +3697,8 @@
       "origin": "GMP",
       "destination": "HNL",
       "month": "2026-12",
-      "returned": 1,
-      "accepted": 1
+      "returned": 0,
+      "accepted": 0
     },
     {
       "origin": "GMP",
@@ -3921,8 +3921,8 @@
       "origin": "GMP",
       "destination": "CJU",
       "month": "2026-12",
-      "returned": 25,
-      "accepted": 20
+      "returned": 26,
+      "accepted": 21
     }
   ],
   "failures": [
