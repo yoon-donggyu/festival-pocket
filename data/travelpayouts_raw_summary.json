@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T20:15:37.003277+00:00",
+  "generated_at_utc": "2026-12-21T00:37:05.422239+00:00",
   "requests": 568,
   "successful_requests": 560,
   "failed_requests": 8,
@@ -57,8 +57,8 @@
       "origin": "ICN",
       "destination": "NRT",
       "month": "2026-12",
-      "returned": 28,
-      "accepted": 23
+      "returned": 27,
+      "accepted": 22
     },
     {
       "origin": "ICN",
@@ -85,8 +85,8 @@
       "origin": "ICN",
       "destination": "HND",
       "month": "2026-12",
-      "returned": 25,
-      "accepted": 23
+      "returned": 24,
+      "accepted": 22
     },
     {
       "origin": "ICN",
@@ -309,8 +309,8 @@
       "origin": "ICN",
       "destination": "HKG",
       "month": "2026-12",
-      "returned": 15,
-      "accepted": 13
+      "returned": 13,
+      "accepted": 11
     },
     {
       "origin": "ICN",
@@ -365,8 +365,8 @@
       "origin": "ICN",
       "destination": "BKK",
       "month": "2026-12",
-      "returned": 6,
-      "accepted": 6
+      "returned": 5,
+      "accepted": 5
     },
     {
       "origin": "ICN",
@@ -561,8 +561,8 @@
       "origin": "ICN",
       "destination": "DAD",
       "month": "2026-12",
-      "returned": 28,
-      "accepted": 23
+      "returned": 26,
+      "accepted": 22
     },
     {
       "origin": "ICN",
@@ -589,8 +589,8 @@
       "origin": "ICN",
       "destination": "CXR",
       "month": "2026-12",
-      "returned": 23,
-      "accepted": 22
+      "returned": 20,
+      "accepted": 19
     },
     {
       "origin": "ICN",
@@ -813,8 +813,8 @@
       "origin": "ICN",
       "destination": "PEK",
       "month": "2026-12",
-      "returned": 7,
-      "accepted": 6
+      "returned": 6,
+      "accepted": 5
     },
     {
       "origin": "ICN",
@@ -840,37 +840,37 @@
     {
       "origin": "ICN",
       "destination": "PKX",
-      "month": "2026-12",
-      "returned": 7,
-      "accepted": 6
-    },
-    {
-      "origin": "ICN",
-      "destination": "TAO",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "TAO",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "TAO",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "TAO",
       "month": "2026-12",
       "returned": 6,
       "accepted": 5
+    },
+    {
+      "origin": "ICN",
+      "destination": "TAO",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "TAO",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "TAO",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "TAO",
+      "month": "2026-12",
+      "returned": 4,
+      "accepted": 4
     },
     {
       "origin": "ICN",
@@ -1009,8 +1009,8 @@
       "origin": "ICN",
       "destination": "ALA",
       "month": "2026-12",
-      "returned": 15,
-      "accepted": 9
+      "returned": 14,
+      "accepted": 8
     },
     {
       "origin": "ICN",
@@ -1037,8 +1037,8 @@
       "origin": "ICN",
       "destination": "TAS",
       "month": "2026-12",
-      "returned": 54,
-      "accepted": 35
+      "returned": 53,
+      "accepted": 34
     },
     {
       "origin": "ICN",
@@ -2017,8 +2017,8 @@
       "origin": "GMP",
       "destination": "HND",
       "month": "2026-12",
-      "returned": 28,
-      "accepted": 23
+      "returned": 27,
+      "accepted": 22
     },
     {
       "origin": "GMP",
@@ -2297,8 +2297,8 @@
       "origin": "GMP",
       "destination": "BKK",
       "month": "2026-12",
-      "returned": 5,
-      "accepted": 5
+      "returned": 4,
+      "accepted": 4
     },
     {
       "origin": "GMP",
@@ -2493,8 +2493,8 @@
       "origin": "GMP",
       "destination": "DAD",
       "month": "2026-12",
-      "returned": 24,
-      "accepted": 23
+      "returned": 23,
+      "accepted": 22
     },
     {
       "origin": "GMP",
@@ -2521,8 +2521,8 @@
       "origin": "GMP",
       "destination": "CXR",
       "month": "2026-12",
-      "returned": 24,
-      "accepted": 23
+      "returned": 21,
+      "accepted": 20
     },
     {
       "origin": "GMP",
@@ -2605,8 +2605,8 @@
       "origin": "GMP",
       "destination": "PQC",
       "month": "2026-12",
-      "returned": 25,
-      "accepted": 22
+      "returned": 24,
+      "accepted": 21
     },
     {
       "origin": "GMP",
@@ -2745,8 +2745,8 @@
       "origin": "GMP",
       "destination": "PEK",
       "month": "2026-12",
-      "returned": 7,
-      "accepted": 6
+      "returned": 6,
+      "accepted": 5
     },
     {
       "origin": "GMP",
@@ -2773,8 +2773,8 @@
       "origin": "GMP",
       "destination": "PKX",
       "month": "2026-12",
-      "returned": 7,
-      "accepted": 6
+      "returned": 6,
+      "accepted": 5
     },
     {
       "origin": "GMP",
@@ -2801,8 +2801,8 @@
       "origin": "GMP",
       "destination": "TAO",
       "month": "2026-12",
-      "returned": 5,
-      "accepted": 4
+      "returned": 3,
+      "accepted": 3
     },
     {
       "origin": "GMP",
@@ -2941,8 +2941,8 @@
       "origin": "GMP",
       "destination": "ALA",
       "month": "2026-12",
-      "returned": 17,
-      "accepted": 10
+      "returned": 16,
+      "accepted": 9
     },
     {
       "origin": "GMP",
@@ -2969,8 +2969,8 @@
       "origin": "GMP",
       "destination": "TAS",
       "month": "2026-12",
-      "returned": 51,
-      "accepted": 35
+      "returned": 50,
+      "accepted": 34
     },
     {
       "origin": "GMP",
