@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T11:01:22.159633+00:00",
+  "generated_at_utc": "2026-12-21T19:23:17.996779+00:00",
   "requests": 568,
   "successful_requests": 560,
   "failed_requests": 8,
@@ -29,8 +29,8 @@
       "origin": "ICN",
       "destination": "KIX",
       "month": "2026-12",
-      "returned": 18,
-      "accepted": 17
+      "returned": 16,
+      "accepted": 15
     },
     {
       "origin": "ICN",
@@ -57,39 +57,39 @@
       "origin": "ICN",
       "destination": "NRT",
       "month": "2026-12",
-      "returned": 22,
+      "returned": 23,
+      "accepted": 19
+    },
+    {
+      "origin": "ICN",
+      "destination": "HND",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "HND",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "HND",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "HND",
+      "month": "2026-12",
+      "returned": 20,
       "accepted": 18
     },
     {
       "origin": "ICN",
-      "destination": "HND",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "HND",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "HND",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "HND",
-      "month": "2026-12",
-      "returned": 24,
-      "accepted": 22
-    },
-    {
-      "origin": "ICN",
       "destination": "FUK",
       "month": "2026-09",
       "returned": 0,
@@ -113,7 +113,7 @@
       "origin": "ICN",
       "destination": "FUK",
       "month": "2026-12",
-      "returned": 16,
+      "returned": 15,
       "accepted": 13
     },
     {
@@ -309,8 +309,8 @@
       "origin": "ICN",
       "destination": "HKG",
       "month": "2026-12",
-      "returned": 13,
-      "accepted": 11
+      "returned": 14,
+      "accepted": 12
     },
     {
       "origin": "ICN",
@@ -364,513 +364,513 @@
     {
       "origin": "ICN",
       "destination": "BKK",
-      "month": "2026-12",
-      "returned": 3,
-      "accepted": 3
-    },
-    {
-      "origin": "ICN",
-      "destination": "CNX",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "CNX",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "CNX",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "CNX",
-      "month": "2026-12",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "HKT",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "HKT",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "HKT",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "HKT",
-      "month": "2026-12",
-      "returned": 15,
-      "accepted": 15
-    },
-    {
-      "origin": "ICN",
-      "destination": "SIN",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "SIN",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "SIN",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "SIN",
       "month": "2026-12",
       "returned": 2,
       "accepted": 2
     },
     {
       "origin": "ICN",
-      "destination": "KUL",
+      "destination": "CNX",
       "month": "2026-09",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "KUL",
+      "destination": "CNX",
       "month": "2026-10",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "KUL",
+      "destination": "CNX",
       "month": "2026-11",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "KUL",
+      "destination": "CNX",
       "month": "2026-12",
-      "returned": 1,
-      "accepted": 1
+      "returned": 0,
+      "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "BKI",
+      "destination": "HKT",
       "month": "2026-09",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "BKI",
+      "destination": "HKT",
       "month": "2026-10",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "BKI",
+      "destination": "HKT",
       "month": "2026-11",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "BKI",
-      "month": "2026-12",
-      "returned": 1,
-      "accepted": 1
-    },
-    {
-      "origin": "ICN",
-      "destination": "DPS",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "DPS",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "DPS",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "DPS",
-      "month": "2026-12",
-      "returned": 4,
-      "accepted": 3
-    },
-    {
-      "origin": "ICN",
-      "destination": "DAD",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "DAD",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "DAD",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "DAD",
-      "month": "2026-12",
-      "returned": 22,
-      "accepted": 19
-    },
-    {
-      "origin": "ICN",
-      "destination": "CXR",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "CXR",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "CXR",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "CXR",
-      "month": "2026-12",
-      "returned": 20,
-      "accepted": 19
-    },
-    {
-      "origin": "ICN",
-      "destination": "HAN",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "HAN",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "HAN",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "HAN",
-      "month": "2026-12",
-      "returned": 3,
-      "accepted": 2
-    },
-    {
-      "origin": "ICN",
-      "destination": "SGN",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "SGN",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "SGN",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "SGN",
-      "month": "2026-12",
-      "returned": 2,
-      "accepted": 1
-    },
-    {
-      "origin": "ICN",
-      "destination": "PQC",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "PQC",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "PQC",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "PQC",
-      "month": "2026-12",
-      "returned": 25,
-      "accepted": 19
-    },
-    {
-      "origin": "ICN",
-      "destination": "CEB",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "CEB",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "CEB",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "CEB",
-      "month": "2026-12",
-      "returned": 5,
-      "accepted": 4
-    },
-    {
-      "origin": "ICN",
-      "destination": "MNL",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "MNL",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "MNL",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "MNL",
-      "month": "2026-12",
-      "returned": 4,
-      "accepted": 1
-    },
-    {
-      "origin": "ICN",
-      "destination": "MPH",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "MPH",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "MPH",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "MPH",
-      "month": "2026-12",
-      "returned": 1,
-      "accepted": 1
-    },
-    {
-      "origin": "ICN",
-      "destination": "PVG",
-      "month": "2026-09",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "PVG",
-      "month": "2026-10",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "PVG",
-      "month": "2026-11",
-      "returned": 0,
-      "accepted": 0
-    },
-    {
-      "origin": "ICN",
-      "destination": "PVG",
+      "destination": "HKT",
       "month": "2026-12",
       "returned": 12,
       "accepted": 12
     },
     {
       "origin": "ICN",
-      "destination": "PEK",
+      "destination": "SIN",
       "month": "2026-09",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "PEK",
+      "destination": "SIN",
       "month": "2026-10",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "PEK",
+      "destination": "SIN",
       "month": "2026-11",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "PEK",
+      "destination": "SIN",
+      "month": "2026-12",
+      "returned": 1,
+      "accepted": 1
+    },
+    {
+      "origin": "ICN",
+      "destination": "KUL",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "KUL",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "KUL",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "KUL",
+      "month": "2026-12",
+      "returned": 1,
+      "accepted": 1
+    },
+    {
+      "origin": "ICN",
+      "destination": "BKI",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "BKI",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "BKI",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "BKI",
+      "month": "2026-12",
+      "returned": 1,
+      "accepted": 1
+    },
+    {
+      "origin": "ICN",
+      "destination": "DPS",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "DPS",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "DPS",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "DPS",
+      "month": "2026-12",
+      "returned": 2,
+      "accepted": 2
+    },
+    {
+      "origin": "ICN",
+      "destination": "DAD",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "DAD",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "DAD",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "DAD",
+      "month": "2026-12",
+      "returned": 17,
+      "accepted": 14
+    },
+    {
+      "origin": "ICN",
+      "destination": "CXR",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "CXR",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "CXR",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "CXR",
+      "month": "2026-12",
+      "returned": 19,
+      "accepted": 19
+    },
+    {
+      "origin": "ICN",
+      "destination": "HAN",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "HAN",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "HAN",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "HAN",
+      "month": "2026-12",
+      "returned": 2,
+      "accepted": 2
+    },
+    {
+      "origin": "ICN",
+      "destination": "SGN",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "SGN",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "SGN",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "SGN",
       "month": "2026-12",
       "returned": 3,
-      "accepted": 3
+      "accepted": 2
     },
     {
       "origin": "ICN",
-      "destination": "PKX",
+      "destination": "PQC",
       "month": "2026-09",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "PKX",
+      "destination": "PQC",
       "month": "2026-10",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "PKX",
+      "destination": "PQC",
       "month": "2026-11",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "PKX",
+      "destination": "PQC",
       "month": "2026-12",
-      "returned": 3,
-      "accepted": 3
+      "returned": 22,
+      "accepted": 16
     },
     {
       "origin": "ICN",
-      "destination": "TAO",
+      "destination": "CEB",
       "month": "2026-09",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "TAO",
+      "destination": "CEB",
       "month": "2026-10",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "TAO",
+      "destination": "CEB",
       "month": "2026-11",
       "returned": 0,
       "accepted": 0
     },
     {
       "origin": "ICN",
-      "destination": "TAO",
+      "destination": "CEB",
+      "month": "2026-12",
+      "returned": 2,
+      "accepted": 2
+    },
+    {
+      "origin": "ICN",
+      "destination": "MNL",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "MNL",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "MNL",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "MNL",
       "month": "2026-12",
       "returned": 4,
-      "accepted": 4
+      "accepted": 1
+    },
+    {
+      "origin": "ICN",
+      "destination": "MPH",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "MPH",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "MPH",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "MPH",
+      "month": "2026-12",
+      "returned": 1,
+      "accepted": 1
+    },
+    {
+      "origin": "ICN",
+      "destination": "PVG",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "PVG",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "PVG",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "PVG",
+      "month": "2026-12",
+      "returned": 14,
+      "accepted": 13
+    },
+    {
+      "origin": "ICN",
+      "destination": "PEK",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "PEK",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "PEK",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "PEK",
+      "month": "2026-12",
+      "returned": 3,
+      "accepted": 3
+    },
+    {
+      "origin": "ICN",
+      "destination": "PKX",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "PKX",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "PKX",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "PKX",
+      "month": "2026-12",
+      "returned": 3,
+      "accepted": 3
+    },
+    {
+      "origin": "ICN",
+      "destination": "TAO",
+      "month": "2026-09",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "TAO",
+      "month": "2026-10",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "TAO",
+      "month": "2026-11",
+      "returned": 0,
+      "accepted": 0
+    },
+    {
+      "origin": "ICN",
+      "destination": "TAO",
+      "month": "2026-12",
+      "returned": 2,
+      "accepted": 2
     },
     {
       "origin": "ICN",
@@ -1009,8 +1009,8 @@
       "origin": "ICN",
       "destination": "ALA",
       "month": "2026-12",
-      "returned": 14,
-      "accepted": 9
+      "returned": 12,
+      "accepted": 7
     },
     {
       "origin": "ICN",
@@ -1037,8 +1037,8 @@
       "origin": "ICN",
       "destination": "TAS",
       "month": "2026-12",
-      "returned": 49,
-      "accepted": 30
+      "returned": 44,
+      "accepted": 25
     },
     {
       "origin": "ICN",
@@ -1681,8 +1681,8 @@
       "origin": "ICN",
       "destination": "JFK",
       "month": "2026-12",
-      "returned": 3,
-      "accepted": 3
+      "returned": 2,
+      "accepted": 2
     },
     {
       "origin": "ICN",
@@ -1709,7 +1709,7 @@
       "origin": "ICN",
       "destination": "YVR",
       "month": "2026-12",
-      "returned": 0,
+      "returned": 1,
       "accepted": 0
     },
     {
@@ -1961,8 +1961,8 @@
       "origin": "GMP",
       "destination": "KIX",
       "month": "2026-12",
-      "returned": 17,
-      "accepted": 16
+      "returned": 16,
+      "accepted": 15
     },
     {
       "origin": "GMP",
@@ -2017,8 +2017,8 @@
       "origin": "GMP",
       "destination": "HND",
       "month": "2026-12",
-      "returned": 22,
-      "accepted": 18
+      "returned": 23,
+      "accepted": 19
     },
     {
       "origin": "GMP",
@@ -2045,7 +2045,7 @@
       "origin": "GMP",
       "destination": "FUK",
       "month": "2026-12",
-      "returned": 16,
+      "returned": 15,
       "accepted": 13
     },
     {
@@ -2241,8 +2241,8 @@
       "origin": "GMP",
       "destination": "HKG",
       "month": "2026-12",
-      "returned": 13,
-      "accepted": 11
+      "returned": 15,
+      "accepted": 13
     },
     {
       "origin": "GMP",
@@ -2269,7 +2269,7 @@
       "origin": "GMP",
       "destination": "MFM",
       "month": "2026-12",
-      "returned": 5,
+      "returned": 4,
       "accepted": 2
     },
     {
@@ -2381,8 +2381,8 @@
       "origin": "GMP",
       "destination": "SIN",
       "month": "2026-12",
-      "returned": 2,
-      "accepted": 2
+      "returned": 1,
+      "accepted": 1
     },
     {
       "origin": "GMP",
@@ -2465,8 +2465,8 @@
       "origin": "GMP",
       "destination": "DPS",
       "month": "2026-12",
-      "returned": 3,
-      "accepted": 3
+      "returned": 2,
+      "accepted": 2
     },
     {
       "origin": "GMP",
@@ -2521,7 +2521,7 @@
       "origin": "GMP",
       "destination": "CXR",
       "month": "2026-12",
-      "returned": 19,
+      "returned": 18,
       "accepted": 18
     },
     {
@@ -2549,7 +2549,7 @@
       "origin": "GMP",
       "destination": "HAN",
       "month": "2026-12",
-      "returned": 3,
+      "returned": 2,
       "accepted": 2
     },
     {
@@ -2577,8 +2577,8 @@
       "origin": "GMP",
       "destination": "SGN",
       "month": "2026-12",
-      "returned": 2,
-      "accepted": 1
+      "returned": 3,
+      "accepted": 2
     },
     {
       "origin": "GMP",
@@ -2633,8 +2633,8 @@
       "origin": "GMP",
       "destination": "CEB",
       "month": "2026-12",
-      "returned": 3,
-      "accepted": 3
+      "returned": 2,
+      "accepted": 2
     },
     {
       "origin": "GMP",
@@ -2717,7 +2717,7 @@
       "origin": "GMP",
       "destination": "PVG",
       "month": "2026-12",
-      "returned": 12,
+      "returned": 13,
       "accepted": 12
     },
     {
@@ -2801,8 +2801,8 @@
       "origin": "GMP",
       "destination": "TAO",
       "month": "2026-12",
-      "returned": 3,
-      "accepted": 3
+      "returned": 2,
+      "accepted": 2
     },
     {
       "origin": "GMP",
@@ -2969,7 +2969,7 @@
       "origin": "GMP",
       "destination": "TAS",
       "month": "2026-12",
-      "returned": 40,
+      "returned": 41,
       "accepted": 25
     },
     {
@@ -3641,7 +3641,7 @@
       "origin": "GMP",
       "destination": "YVR",
       "month": "2026-12",
-      "returned": 0,
+      "returned": 1,
       "accepted": 0
     },
     {
