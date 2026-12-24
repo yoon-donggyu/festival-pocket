@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T16:45:24.808248+00:00",
+  "generated_at_utc": "2026-12-24T21:25:13.934152+00:00",
   "requests": 568,
   "successful_requests": 560,
   "failed_requests": 8,
@@ -1989,8 +1989,8 @@
       "origin": "GMP",
       "destination": "NRT",
       "month": "2026-12",
-      "returned": 9,
-      "accepted": 7
+      "returned": 8,
+      "accepted": 6
     },
     {
       "origin": "GMP",
@@ -2969,7 +2969,7 @@
       "origin": "GMP",
       "destination": "TAS",
       "month": "2026-12",
-      "returned": 21,
+      "returned": 20,
       "accepted": 10
     },
     {
