@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T12:05:20.147281+00:00",
+  "generated_at_utc": "2026-12-28T20:17:09.700304+00:00",
   "requests": 568,
   "successful_requests": 560,
   "failed_requests": 8,
@@ -85,8 +85,8 @@
       "origin": "ICN",
       "destination": "HND",
       "month": "2026-12",
-      "returned": 2,
-      "accepted": 2
+      "returned": 0,
+      "accepted": 0
     },
     {
       "origin": "ICN",
@@ -561,8 +561,8 @@
       "origin": "ICN",
       "destination": "DAD",
       "month": "2026-12",
-      "returned": 3,
-      "accepted": 1
+      "returned": 0,
+      "accepted": 0
     },
     {
       "origin": "ICN",
@@ -645,7 +645,7 @@
       "origin": "ICN",
       "destination": "SGN",
       "month": "2026-12",
-      "returned": 1,
+      "returned": 0,
       "accepted": 0
     },
     {
@@ -785,7 +785,7 @@
       "origin": "ICN",
       "destination": "PVG",
       "month": "2026-12",
-      "returned": 1,
+      "returned": 0,
       "accepted": 0
     },
     {
@@ -1038,7 +1038,7 @@
       "destination": "TAS",
       "month": "2026-12",
       "returned": 6,
-      "accepted": 0
+      "accepted": 1
     },
     {
       "origin": "ICN",
@@ -1149,7 +1149,7 @@
       "origin": "ICN",
       "destination": "IST",
       "month": "2026-12",
-      "returned": 3,
+      "returned": 2,
       "accepted": 1
     },
     {
@@ -1317,8 +1317,8 @@
       "origin": "ICN",
       "destination": "MUC",
       "month": "2026-12",
-      "returned": 1,
-      "accepted": 1
+      "returned": 0,
+      "accepted": 0
     },
     {
       "origin": "ICN",
@@ -2577,7 +2577,7 @@
       "origin": "GMP",
       "destination": "SGN",
       "month": "2026-12",
-      "returned": 1,
+      "returned": 0,
       "accepted": 0
     },
     {
@@ -2717,7 +2717,7 @@
       "origin": "GMP",
       "destination": "PVG",
       "month": "2026-12",
-      "returned": 1,
+      "returned": 0,
       "accepted": 0
     },
     {
@@ -2969,8 +2969,8 @@
       "origin": "GMP",
       "destination": "TAS",
       "month": "2026-12",
-      "returned": 5,
-      "accepted": 0
+      "returned": 6,
+      "accepted": 1
     },
     {
       "origin": "GMP",
