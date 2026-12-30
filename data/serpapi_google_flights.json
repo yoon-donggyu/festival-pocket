@@ -1,97 +1,13 @@
 {
-  "generated_at_utc": "2026-12-29T17:29:12.925755+00:00",
+  "generated_at_utc": "2026-12-30T02:00:07.510148+00:00",
   "quota_policy": {
     "runs_per_day": 2,
     "queries_per_run": 6,
     "approx_monthly_30d": 360,
     "jeju_serpapi_queries": 0
   },
-  "queries_this_run": 3,
-  "run_results": [
-    {
-      "candidate_key": "ICN|HKG|2026-12-29|2026-12-31|MF|878",
-      "checked_at_utc": "2026-12-29T17:29:12.925755+00:00",
-      "rank_at_check": 2,
-      "selection_priority": 74,
-      "selection_reasons": [
-        "신규/미검증",
-        "검증 24시간 경과"
-      ],
-      "origin": "ICN",
-      "destination": "HKG",
-      "destination_name": "홍콩",
-      "departure_date": "2026-12-29",
-      "return_date": "2026-12-31",
-      "travelpayouts_price_krw": 481711,
-      "travelpayouts_airline": "MF",
-      "travelpayouts_flight_number": "878",
-      "ok": true,
-      "serpapi_status": "Success",
-      "google_flights_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI2LTEyLTI5agcIARIDSUNOcgcIARIDSEtHGh4SCjIwMjYtMTItMzFqBwgBEgNIS0dyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ",
-      "google_flight_groups": 0,
-      "google_min_price_krw": null,
-      "exact_flight_match": false,
-      "google_exact_flight_price_krw": null,
-      "price_delta_pct": null,
-      "price_match_level": "unknown",
-      "matched_examples": []
-    },
-    {
-      "candidate_key": "ICN|FUK|2026-12-29|2026-12-31|KE|755",
-      "checked_at_utc": "2026-12-29T17:29:12.925755+00:00",
-      "rank_at_check": 3,
-      "selection_priority": 73,
-      "selection_reasons": [
-        "신규/미검증",
-        "검증 24시간 경과"
-      ],
-      "origin": "ICN",
-      "destination": "FUK",
-      "destination_name": "후쿠오카",
-      "departure_date": "2026-12-29",
-      "return_date": "2026-12-31",
-      "travelpayouts_price_krw": 997562,
-      "travelpayouts_airline": "KE",
-      "travelpayouts_flight_number": "755",
-      "ok": true,
-      "serpapi_status": "Success",
-      "google_flights_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI2LTEyLTI5agcIARIDSUNOcgcIARIDRlVLGh4SCjIwMjYtMTItMzFqBwgBEgNGVUtyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ",
-      "google_flight_groups": 0,
-      "google_min_price_krw": null,
-      "exact_flight_match": false,
-      "google_exact_flight_price_krw": null,
-      "price_delta_pct": null,
-      "price_match_level": "unknown",
-      "matched_examples": []
-    },
-    {
-      "candidate_key": "ICN|PKX|2026-12-29|2026-12-31|CA|132",
-      "checked_at_utc": "2026-12-29T17:29:12.925755+00:00",
-      "rank_at_check": 1,
-      "selection_priority": 35,
-      "selection_reasons": [
-        "검증 24시간 경과"
-      ],
-      "origin": "ICN",
-      "destination": "PKX",
-      "destination_name": "베이징/다싱",
-      "departure_date": "2026-12-29",
-      "return_date": "2026-12-31",
-      "travelpayouts_price_krw": 376384,
-      "travelpayouts_airline": "CA",
-      "travelpayouts_flight_number": "132",
-      "ok": true,
-      "serpapi_status": "Success",
-      "google_flights_url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI2LTEyLTI5agcIARIDSUNOcgcIARIDUEtYGh4SCjIwMjYtMTItMzFqBwgBEgNQS1hyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ",
-      "google_flight_groups": 0,
-      "google_min_price_krw": null,
-      "exact_flight_match": false,
-      "google_exact_flight_price_krw": null,
-      "price_delta_pct": null,
-      "price_match_level": "unknown",
-      "matched_examples": []
-    }
-  ],
+  "queries_this_run": 0,
+  "run_results": [],
   "results": [
     {
       "candidate_key": "ICN|PKX|2026-12-29|2026-12-31|CA|132",
